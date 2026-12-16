@@ -16,6 +16,6 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
       - name: Lint
-        run: uv run --no-check ruff check .
+        run: uv run --no-sync ruff check .
       - name: Test
         run: uv run --no-sync pytest
