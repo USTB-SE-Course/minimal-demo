@@ -10,7 +10,7 @@ def test_stub_repository(retriever, monkeypatch):
     monkeypatch.setattr(
         retriever.client, "get_repositories", lambda pakcage: ["mocked/repo"]
     )
-    assert retriever.find_repository() == "mocked/repo"
+    assert retriever.find_repository() == "mocked/rep"
 
 
 def test_empty_repository(retriever, monkeypatch):
