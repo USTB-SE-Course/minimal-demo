@@ -2,7 +2,7 @@ from unittest.mock import Mock
 
 import pytest
 
-from testing_demo.retriever import WoCRetrieverV2
+from minimal_demo.retriever import WoCRetrieverV2
 
 
 def test_woc_interaction():
